@@ -22,13 +22,12 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="带限制的最短路">
 <meta property="og:url" content="https://fkjkkll.github.io/2022/09/07/%E5%B8%A6%E9%99%90%E5%88%B6%E7%9A%84%E6%9C%80%E7%9F%AD%E8%B7%AF/index.html">
-<meta property="og:site_name" content="Lizq的个人博客">
+<meta property="og:site_name" content="Lizq 的博客">
 <meta property="og:description" content="带限制的最短路 错误示例（Dijkstra） 全局的dist记录着最短距离，但它并未记录是几跳获得的。例如，到达终点的前一跳，从X-&gt;dst，我的代码中只限制了到达X最多k+1跳，此时更新了dist[X]，当更新到dst时，利用的dist[X]是经过k跳的X作为跳板，则结果是经过了k+2跳，超出了限制，因此结果必然是错误的。 123456789101112131415161718192021">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2022-09-07T06:37:30.000Z">
-<meta property="article:modified_time" content="2022-09-19T13:59:01.669Z">
+<meta property="article:modified_time" content="2026-12-06T06:58:11.741Z">
 <meta property="article:author" content="Lizq">
-<meta property="article:tag" content="图">
 <meta property="article:tag" content="算法">
 <meta name="twitter:card" content="summary">
 
@@ -39,7 +38,7 @@
 <script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://fkjkkll.github.io/2022/09/07/%E5%B8%A6%E9%99%90%E5%88%B6%E7%9A%84%E6%9C%80%E7%9F%AD%E8%B7%AF/","path":"2022/09/07/带限制的最短路/","title":"带限制的最短路"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>带限制的最短路 | Lizq的个人博客</title>
+<title>带限制的最短路 | Lizq 的博客</title>
   
 
 
@@ -96,10 +95,9 @@
 
     <a href="/" class="brand" rel="start">
       <i class="logo-line"></i>
-      <p class="site-title">Lizq的个人博客</p>
+      <p class="site-title">Lizq 的博客</p>
       <i class="logo-line"></i>
     </a>
-      <p class="site-subtitle" itemprop="description">把一个引擎拆开，再装回去。</p>
   </div>
 
   <div class="site-nav-right">
@@ -168,12 +166,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="带限制的最短路 | Lizq的个人博客">
+      <meta itemprop="name" content="带限制的最短路 | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -249,7 +247,6 @@
     <footer class="post-footer">
           <div class="post-tags">
               <a href="/tags/%E7%AE%97%E6%B3%95/" rel="tag"># 算法</a>
-              <a href="/tags/%E5%9B%BE/" rel="tag"># 图</a>
           </div>
 
         

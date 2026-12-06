@@ -1266,7 +1266,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #4982ff;
+  background: #530f37;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -3226,15 +3226,16 @@ h6 {
   font-size: 1.0625rem;
 }
 .post-body h2 {
-  padding-bottom: 0.35em;
-  border-bottom: 1px solid var(--line);
+  margin-top: 2.4em;
 }
 .post-body a {
   color: var(--accent);
-  border-bottom: 1px solid var(--accent-dim);
+  border-bottom: 0;
+  text-decoration: none;
 }
 .post-body a:hover {
-  border-bottom-color: var(--accent);
+  color: var(--accent);
+  border-bottom: 1px solid var(--accent);
 }
 .post-body strong {
   color: var(--fg-strong);
@@ -3503,7 +3504,9 @@ h6 {
 }
 /* --- archive page -------------------------------------------------------- */
 .main-inner.archive,
-.main-inner.arichive {
+.main-inner.arichive,
+.main-inner.tag,
+.main-inner.category {
   padding-top: 64px;
 }
 .posts-collapse .post-block {
@@ -3531,6 +3534,25 @@ h6 {
   font-size: 0.8125rem;
   letter-spacing: 0.04em;
   text-align: left;
+}
+.main-inner.tag .post-content .collection-title .collection-header,
+.main-inner.category .post-content .collection-title .collection-header {
+  margin: 0 0 6px;
+  color: var(--fg-strong);
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+.main-inner.tag .collection-title .collection-header small,
+.main-inner.category .collection-title .collection-header small {
+  margin-left: 0.55em;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
 }
 .posts-collapse .post-content .collection-year {
   position: static;
@@ -3566,16 +3588,16 @@ h6 {
   align-items: baseline;
   gap: 16px;
   margin: 0;
-  padding: 14px 0;
-  border-bottom: 1px solid var(--line-soft);
-  transition: border-color 0.18s ease;
+  padding: 15px 0;
+  border-bottom: 0 !important;
+  transition: color 0.18s ease;
 }
 .posts-collapse .post-content .post-header::before,
 .posts-collapse .post-content .post-header::after {
   display: none;
 }
-.posts-collapse .post-content .post-header:hover {
-  border-bottom-color: var(--accent-dim);
+.posts-collapse .post-content .post-header:hover .post-title-link {
+  color: var(--accent);
 }
 .posts-collapse .post-content .post-meta-container {
   flex: 0 0 auto;
@@ -3638,37 +3660,133 @@ h6 {
   border-color: var(--accent-dim);
 }
 /* --- search popup -------------------------------------------------------- */
-.search-popup {
-  background: rgba(10,12,15,0.78);
-  backdrop-filter: blur(4px);
+/* NexT 的搜索弹层是浅色皮肤写死的（header #eee、输入框透明、关键词 #ff2a2a），
+   在深色站点上会变成「浅色输入条 + 深色结果区」的拼盘，文字和底色几乎同色。
+   这里按深色皮肤重写：让弹层、头部、输入框、结果、关键词全部用同一套 token。 */
+.search-pop-overlay {
+  background: rgba(4,6,9,0.72);
+  backdrop-filter: blur(6px);
 }
-.search-popup-wrap {
+.search-popup {
+  background: var(--bg-soft);
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: var(--bg-soft);
+  box-shadow: 0 24px 64px rgba(0,0,0,0.55);
+  height: 76vh;
+  overflow: hidden;
 }
-.search-popup-title,
-.search-popup-result {
-  color: var(--muted);
+.search-popup .search-header {
+  background: transparent;
+  border-bottom: 1px solid var(--line);
+  padding: 14px 18px;
 }
-.search-input {
-  background: var(--bg);
-  border: 1px solid var(--line);
-  color: var(--fg);
+.search-popup .search-icon {
+  color: var(--muted-dim);
+  font-size: 0.875rem;
 }
-.search-input::placeholder {
+.search-popup input.search-input {
+  background: transparent;
+  border: 0;
+  color: var(--fg-strong);
+  caret-color: var(--accent);
+  font-family: var(--sans);
+  font-size: 1rem;
+}
+.search-popup input.search-input::placeholder {
   color: var(--muted-dim);
 }
-.local-search-result-cls .search-result-list li a {
-  color: var(--fg);
+.search-popup .popup-btn-close {
+  color: var(--muted-dim);
 }
-.local-search-result-cls .search-result-list li a:hover {
+.search-popup .popup-btn-close:hover .fa {
+  color: var(--fg-strong);
+}
+.search-popup .search-result-container {
+  flex: 1 1 auto;
+  height: calc(100% - 56px);
+  padding: 6px 22px 18px;
+}
+.search-popup .search-stats {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  padding: 14px 0 4px;
+}
+.search-popup .search-result-container hr {
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--line);
+  height: 0;
+  margin: 4px 0 0;
+}
+.search-popup .search-result-list {
+  list-style: none;
+  margin: 0;
+}
+.search-popup .search-result-list li {
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0 16px;
+}
+.search-popup .search-result-list li:last-child {
+  border-bottom: 0;
+}
+.search-popup a.search-result-title {
+  color: var(--fg-strong);
+  font-family: var(--serif);
+  font-size: 0.9875rem;
+  font-weight: 600;
+}
+.search-popup a.search-result-title:hover {
   color: var(--accent);
+}
+.search-popup p.search-result {
+  border-bottom: 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.75;
+  margin: 6px 0 0;
+  overflow-wrap: anywhere;
+  padding: 0;
+  white-space: normal;
+}
+.search-popup mark.search-keyword {
+  background: rgba(216,161,92,0.16);
+  border-bottom: 0;
+  border-radius: 3px;
+  color: var(--accent);
+  font-weight: 600;
+  padding: 0 2px;
+}
+.search-popup .search-result-icon {
+  color: var(--line);
+}
+.search-popup .search-result-container::-webkit-scrollbar {
+  width: 8px;
+}
+.search-popup .search-result-container::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 4px;
 }
 /* --- small screens ------------------------------------------------------- */
 @media (max-width: 767px) {
   .header {
     padding: 26px 20px 0;
+  }
+  .search-pop-overlay .search-popup {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    height: 100%;
+    max-height: 100%;
+    width: 100%;
+  }
+  .search-popup .search-result-container {
+    height: calc(100% - 56px);
+    max-height: none;
+    padding: 4px 16px 16px;
+  }
+  .search-popup .search-header {
+    padding: 10px 14px;
   }
   .home-hero {
     padding: 54px 20px 38px;

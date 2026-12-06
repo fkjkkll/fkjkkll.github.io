@@ -22,12 +22,14 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="Möller-Trumbore射线三角形求交算法">
 <meta property="og:url" content="https://fkjkkll.github.io/2026/10/31/Moller-Trumbore%E5%B0%84%E7%BA%BF%E4%B8%89%E8%A7%92%E5%BD%A2%E6%B1%82%E4%BA%A4%E7%AE%97%E6%B3%95/index.html">
-<meta property="og:site_name" content="Lizq的个人博客">
+<meta property="og:site_name" content="Lizq 的博客">
 <meta property="og:description" content="射线与三角形求交：Möller–Trumbore 算法详解与证明 前言 这篇文章是我和 AI 一来一回聊出来的。 起因只是一个很小的问题：射线与三角形求交，除了「先求射线与平面的交点、再判断点是否在三角形内」这个老办法，Möller–Trumbore 那个一口气解出 t,u,v 的做法究竟是怎么来的？结果问题越追越多——为什么这里冒出一个克莱姆法则？克莱姆法则本身为什么成立？混合积为什么能写成行列">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-10-31T09:45:31.000Z">
-<meta property="article:modified_time" content="2026-10-31T09:46:26.888Z">
+<meta property="article:modified_time" content="2026-12-06T06:58:11.702Z">
 <meta property="article:author" content="Lizq">
+<meta property="article:tag" content="图形学">
+<meta property="article:tag" content="算法">
 <meta name="twitter:card" content="summary">
 
 
@@ -37,7 +39,7 @@
 <script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://fkjkkll.github.io/2026/10/31/Moller-Trumbore%E5%B0%84%E7%BA%BF%E4%B8%89%E8%A7%92%E5%BD%A2%E6%B1%82%E4%BA%A4%E7%AE%97%E6%B3%95/","path":"2026/10/31/Moller-Trumbore射线三角形求交算法/","title":"Möller-Trumbore射线三角形求交算法"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>Möller-Trumbore射线三角形求交算法 | Lizq的个人博客</title>
+<title>Möller-Trumbore射线三角形求交算法 | Lizq 的博客</title>
   
 
 
@@ -94,10 +96,9 @@
 
     <a href="/" class="brand" rel="start">
       <i class="logo-line"></i>
-      <p class="site-title">Lizq的个人博客</p>
+      <p class="site-title">Lizq 的博客</p>
       <i class="logo-line"></i>
     </a>
-      <p class="site-subtitle" itemprop="description">把一个引擎拆开，再装回去。</p>
   </div>
 
   <div class="site-nav-right">
@@ -166,12 +167,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="Möller-Trumbore射线三角形求交算法 | Lizq的个人博客">
+      <meta itemprop="name" content="Möller-Trumbore射线三角形求交算法 | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -853,6 +854,10 @@ c100.7 8.3 195.3 44 280 108 55.3 42 101.7 93 139 153l9 14c2.7-4 5.7-8.7 9-14
     
 
     <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/%E7%AE%97%E6%B3%95/" rel="tag"># 算法</a>
+              <a href="/tags/%E5%9B%BE%E5%BD%A2%E5%AD%A6/" rel="tag"># 图形学</a>
+          </div>
 
         
 

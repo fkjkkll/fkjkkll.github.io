@@ -22,13 +22,14 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="Csharp Span">
 <meta property="og:url" content="https://fkjkkll.github.io/2026/02/14/Csharp-span/index.html">
-<meta property="og:site_name" content="Lizq的个人博客">
+<meta property="og:site_name" content="Lizq 的博客">
 <meta property="og:description" content="Span Span是 C# 7.2 引入的值类型，核心作用是零分配、高性能地表示连续的内存区域，可以直接操作数组、字符串、非托管内存等连续内存块，避免不必要的内存拷贝，大幅减少GC压力。 总的来说：Span就像一个 “内存视图”，不拥有内存，只是对已有内存的安全封装和高效访问。 1.1 核心用法 1.1.1 高性能内存操作，避免数组拷贝 传统方式处理数组子集时会产生拷贝，Span直接操作原内存：">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-02-13T16:37:40.000Z">
-<meta property="article:modified_time" content="2026-03-07T09:27:09.673Z">
+<meta property="article:modified_time" content="2026-12-06T06:58:11.720Z">
 <meta property="article:author" content="Lizq">
 <meta property="article:tag" content="C#">
+<meta property="article:tag" content="性能优化">
 <meta name="twitter:card" content="summary">
 
 
@@ -38,7 +39,7 @@
 <script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://fkjkkll.github.io/2026/02/14/Csharp-span/","path":"2026/02/14/Csharp-span/","title":"Csharp Span"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>Csharp Span | Lizq的个人博客</title>
+<title>Csharp Span | Lizq 的博客</title>
   
 
 
@@ -95,10 +96,9 @@
 
     <a href="/" class="brand" rel="start">
       <i class="logo-line"></i>
-      <p class="site-title">Lizq的个人博客</p>
+      <p class="site-title">Lizq 的博客</p>
       <i class="logo-line"></i>
     </a>
-      <p class="site-subtitle" itemprop="description">把一个引擎拆开，再装回去。</p>
   </div>
 
   <div class="site-nav-right">
@@ -167,12 +167,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="Csharp Span | Lizq的个人博客">
+      <meta itemprop="name" content="Csharp Span | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -280,7 +280,8 @@
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/C/" rel="tag"># C#</a>
+              <a href="/tags/csharp/" rel="tag"># C#</a>
+              <a href="/tags/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96/" rel="tag"># 性能优化</a>
           </div>
 
         

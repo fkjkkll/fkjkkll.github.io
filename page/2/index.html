@@ -19,9 +19,9 @@
 <script class="next-config" data-name="main" type="application/json">{"hostname":"fkjkkll.github.io","root":"/","images":"/images","scheme":"Muse","darkmode":false,"version":"8.26.0","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"remove","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"stackoverflow-dark","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta property="og:type" content="website">
-<meta property="og:title" content="Lizq的个人博客">
+<meta property="og:title" content="Lizq 的博客">
 <meta property="og:url" content="https://fkjkkll.github.io/page/2/index.html">
-<meta property="og:site_name" content="Lizq的个人博客">
+<meta property="og:site_name" content="Lizq 的博客">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:author" content="Lizq">
 <meta name="twitter:card" content="summary">
@@ -33,7 +33,7 @@
 <script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":true,"isPost":false,"lang":"zh-CN","comments":"","permalink":"","path":"page/2/index.html","title":""}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>Lizq的个人博客</title>
+<title>Lizq 的博客</title>
   
 
 
@@ -90,10 +90,9 @@
 
     <a href="/" class="brand" rel="start">
       <i class="logo-line"></i>
-      <h1 class="site-title">Lizq的个人博客</h1>
+      <h1 class="site-title">Lizq 的博客</h1>
       <i class="logo-line"></i>
     </a>
-      <p class="site-subtitle" itemprop="description">把一个引擎拆开，再装回去。</p>
   </div>
 
   <div class="site-nav-right">
@@ -161,12 +160,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Lizq的个人博客">
+      <meta itemprop="name" content=" | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -224,7 +223,7 @@
         
         
     <div class="post-tags post-tags-index">
-        <a href="/tags/%E7%AE%97%E6%B3%95/" rel="tag">#算法</a>
+        <a href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" rel="tag">#数据结构</a>
     </div>
 
         <!--noindex-->
@@ -268,12 +267,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Lizq的个人博客">
+      <meta itemprop="name" content=" | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -306,7 +305,7 @@
         <i class="far fa-clock"></i>
       </span>
       <span class="post-meta-item-text">阅读时长 &asymp;</span>
-      <span>38 分钟</span>
+      <span>39 分钟</span>
     </span>
 </div>
 
@@ -319,14 +318,14 @@
     <div class="post-body" itemprop="articleBody">
           <div class="index-excerpt"><h1>算法图解</h1>
 <p>ORCA避障算法，出自2011年的一篇论文<a target="_blank" rel="noopener" href="https://gamma.cs.unc.edu/ORCA/publications/ORCA.pdf">《Optimal Reciprocal Collision Avoidance》</a>。该算法的思想不算复杂，但实现上有很多细节需要注意。网上已有很多对该算法的讲解，但是大多都比较粗略，很多细节并未详解，缺少很多图解来帮助理解，因此本文着重通过图解的形式，辅以文字，来剖析该算法的思想，并对关键源码进行解释。</p>
+<p>博客内容同步上传到 <a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/2021360937043534717">个人知乎</a></p>
 <h2 id="速度障碍（VO-Velocity-Obstacle）">速度障碍（VO, Velocity Obstacle）</h2>
-<p>如图所示，假设存在A、B两个对象，它们以图中的速度（速度是向量，包含方向和模大小）运动。</p>
-<p><img src="https://raw.githubusercontent.com/fkjkkll/OnlineSource/refs/heads/master/Image/CollisionAvoidance/1-two-objs.png" alt="两个即将碰撞的对象"></p></div>
+<p>如图所示，假设存在A、B两个对象，它们以图中的速度（速度是向量，包含方向和模大小）运动。</p></div>
         
         
     <div class="post-tags post-tags-index">
-        <a href="/tags/Unity/" rel="tag">#Unity</a>
-        <a href="/tags/%E9%81%BF%E9%9A%9C/" rel="tag">#避障</a>
+        <a href="/tags/%E7%AE%97%E6%B3%95/" rel="tag">#算法</a>
+        <a href="/tags/%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/" rel="tag">#游戏开发</a>
     </div>
 
         <!--noindex-->
@@ -370,12 +369,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Lizq的个人博客">
+      <meta itemprop="name" content=" | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -431,7 +430,7 @@
         
         
     <div class="post-tags post-tags-index">
-        <a href="/tags/C/" rel="tag">#C#</a>
+        <a href="/tags/csharp/" rel="tag">#C#</a>
     </div>
 
         <!--noindex-->
@@ -475,12 +474,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Lizq的个人博客">
+      <meta itemprop="name" content=" | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -532,7 +531,8 @@
         
         
     <div class="post-tags post-tags-index">
-        <a href="/tags/%E7%A2%B0%E6%92%9E%E6%A3%80%E6%B5%8B/" rel="tag">#碰撞检测</a>
+        <a href="/tags/%E7%AE%97%E6%B3%95/" rel="tag">#算法</a>
+        <a href="/tags/%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/" rel="tag">#游戏开发</a>
     </div>
 
         <!--noindex-->
@@ -576,12 +576,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Lizq的个人博客">
+      <meta itemprop="name" content=" | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -634,7 +634,8 @@
         
         
     <div class="post-tags post-tags-index">
-        <a href="/tags/C/" rel="tag">#C#</a>
+        <a href="/tags/csharp/" rel="tag">#C#</a>
+        <a href="/tags/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96/" rel="tag">#性能优化</a>
     </div>
 
         <!--noindex-->
@@ -678,12 +679,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Lizq的个人博客">
+      <meta itemprop="name" content=" | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -738,7 +739,7 @@
         
         
     <div class="post-tags post-tags-index">
-        <a href="/tags/C/" rel="tag">#C#</a>
+        <a href="/tags/csharp/" rel="tag">#C#</a>
     </div>
 
         <!--noindex-->
@@ -782,12 +783,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Lizq的个人博客">
+      <meta itemprop="name" content=" | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -840,9 +841,8 @@
         
         
     <div class="post-tags post-tags-index">
-        <a href="/tags/C/" rel="tag">#C#</a>
         <a href="/tags/Unity/" rel="tag">#Unity</a>
-        <a href="/tags/FGUI/" rel="tag">#FGUI</a>
+        <a href="/tags/%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/" rel="tag">#游戏开发</a>
     </div>
 
         <!--noindex-->
@@ -886,12 +886,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Lizq的个人博客">
+      <meta itemprop="name" content=" | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -943,8 +943,8 @@
         
         
     <div class="post-tags post-tags-index">
-        <a href="/tags/C/" rel="tag">#C#</a>
         <a href="/tags/Unity/" rel="tag">#Unity</a>
+        <a href="/tags/%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/" rel="tag">#游戏开发</a>
     </div>
 
         <!--noindex-->
@@ -988,12 +988,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Lizq的个人博客">
+      <meta itemprop="name" content=" | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -1049,7 +1049,8 @@
         
         
     <div class="post-tags post-tags-index">
-        <a href="/tags/C/" rel="tag">#C#</a>
+        <a href="/tags/csharp/" rel="tag">#C#</a>
+        <a href="/tags/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96/" rel="tag">#性能优化</a>
     </div>
 
         <!--noindex-->
@@ -1093,12 +1094,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Lizq的个人博客">
+      <meta itemprop="name" content="Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Lizq的个人博客">
+      <meta itemprop="name" content=" | Lizq 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -1150,9 +1151,7 @@
         
         
     <div class="post-tags post-tags-index">
-        <a href="/tags/C/" rel="tag">#C#</a>
-        <a href="/tags/Unity/" rel="tag">#Unity</a>
-        <a href="/tags/FGUI/" rel="tag">#FGUI</a>
+        <a href="/tags/csharp/" rel="tag">#C#</a>
     </div>
 
         <!--noindex-->
