@@ -1266,7 +1266,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #fffeff;
+  background: #b5cf86;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -3290,6 +3290,31 @@ header.header {
   border-bottom: 1px solid var(--accent);
   border-radius: 0;
 }
+/* --- about / standalone pages -------------------------------------------- */
+.main-inner.page .post-body h1:first-of-type {
+  margin-top: 0;
+  font-family: var(--serif);
+  font-size: 2.5rem;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+/* 紧接大标题的那一行当作副标题（个人介绍里的「游戏客户端开发 · Unity / C#」） */
+.main-inner.page .post-body > p:nth-of-type(1) {
+  margin: 1.1em 0 1.9em;
+  color: var(--accent);
+  font-size: 1.0625rem;
+  letter-spacing: 0.01em;
+}
+.main-inner.page .post-body h2 {
+  margin-top: 2.9em;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+  font-size: 1.5rem;
+}
+.main-inner.page .post-body h3 {
+  margin-top: 1.9em;
+}
 /* --- post page ----------------------------------------------------------- */
 .main-inner.post,
 .main-inner.page {
@@ -3997,5 +4022,21 @@ header.header {
   }
   .footer-inner {
     padding: 22px 0 36px;
+  }
+}
+/* 极窄屏（≤400px）：把顶栏再收紧一档，避免四项菜单挤到品牌 */
+@media (max-width: 400px) {
+  header.header {
+    gap: 10px;
+    padding: 14px 16px 12px;
+  }
+  .site-title {
+    font-size: 0.9375rem !important;
+  }
+  .site-nav .main-menu {
+    gap: 10px !important;
+  }
+  .site-nav .menu-item a {
+    font-size: 0.6875rem !important;
   }
 }
