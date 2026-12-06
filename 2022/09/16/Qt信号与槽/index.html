@@ -215,10 +215,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E7%8C%9C%E6%B5%8B1%EF%BC%9A%E5%9B%9E%E8%B0%83%E5%87%BD%E6%95%B0"><span class="toc-inline-list-text">猜测1：回调函数</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E7%8C%9C%E6%B5%8B2%EF%BC%9A%E8%A7%82%E5%AF%9F%E8%80%85%E6%A8%A1%E5%BC%8F"><span class="toc-inline-list-text">猜测2：观察者模式</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E7%9C%9F%E5%AE%9E%E7%9A%84Qt%E4%BF%A1%E5%8F%B7%E4%B8%8E%E6%A7%BD"><span class="toc-inline-list-text">真实的Qt信号与槽</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E5%8F%82%E8%80%83"><span class="toc-inline-list-text">参考</span></a></li></ol>
-            </details><p>Qt的信号与槽机制是如何实现的？</p>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><p>Qt的信号与槽机制是如何实现的？</p>
 <h2 id="猜测1：回调函数">猜测1：回调函数</h2>
 <ul>
 <li>这里用C11出现的function来封装所有可调用的对象：函数、指针、lambda、bind创建的对象、重载了小括号的仿函数</li>

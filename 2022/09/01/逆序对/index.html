@@ -215,10 +215,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#1-%E5%BD%92%E5%B9%B6%E6%8E%92%E5%BA%8F"><span class="toc-inline-list-text">1 归并排序</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#2-%E7%A6%BB%E6%95%A3%E5%8C%96-%E6%A0%91%E7%8A%B6%E6%95%B0%E7%BB%84"><span class="toc-inline-list-text">2 离散化+树状数组</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E5%B0%8F%E8%AE%B0"><span class="toc-inline-list-text">小记</span></a></li></ol>
-            </details><h1><a target="_blank" rel="noopener" href="https://leetcode.cn/problems/shu-zu-zhong-de-ni-xu-dui-lcof/">逆序对计算</a></h1>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h1><a target="_blank" rel="noopener" href="https://leetcode.cn/problems/shu-zu-zhong-de-ni-xu-dui-lcof/">逆序对计算</a></h1>
 <h2 id="1-归并排序">1 归并排序</h2>
 <p>归并排序天然就可统计逆序对，在归并时有以下两种方式统计：</p>
 <p>当左侧当前指针指向位置的数字CUR较小时，本轮将其加入归并后的数组，注意到右数组当前指针左边的都是小于CUR的，但是他们位置却在其右侧，所以逆序对贡献为<code>l2-old_l2</code></p>

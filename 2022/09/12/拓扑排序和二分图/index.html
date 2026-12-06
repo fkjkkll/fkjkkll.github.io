@@ -217,10 +217,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#1-%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F%EF%BC%88%E6%9C%89%E5%90%91%E5%9B%BE%EF%BC%89"><span class="toc-inline-list-text">1 拓扑排序（有向图）</span></a><ol class="toc-inline-list-child"><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E8%AF%BE%E7%A8%8B%E8%A1%A8%E2%85%A1"><span class="toc-inline-list-text">课程表Ⅱ</span></a></li></ol></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#2-%E4%BA%8C%E5%88%86%E5%9B%BE%EF%BC%88%E6%97%A0%E5%90%91%E5%9B%BE%EF%BC%89"><span class="toc-inline-list-text">2 二分图（无向图）</span></a><ol class="toc-inline-list-child"><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E5%8F%AF%E8%83%BD%E7%9A%84%E4%BA%8C%E5%88%86%E6%B3%95"><span class="toc-inline-list-text">可能的二分法</span></a></li></ol></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E5%8F%82%E8%80%83"><span class="toc-inline-list-text">参考</span></a></li></ol>
-            </details><h2 id="1-拓扑排序（有向图）">1 拓扑排序（有向图）</h2>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h2 id="1-拓扑排序（有向图）">1 拓扑排序（有向图）</h2>
 <h3 id="课程表Ⅱ"><a target="_blank" rel="noopener" href="https://leetcode.cn/problems/course-schedule-ii/">课程表Ⅱ</a></h3>
 <h4 id="1-1-BFS（易理解）">1.1 BFS（易理解）</h4>
 <p>创建一个表示入度的数组，初始将入度为0的节点加入队列，后续依次弹出队列，每次弹出node，减小node指向的节点的入度，入度为0的加入队列，直到队列为空，结果需要判定出队列的节点数和图的总节点数相同，不同则代表有循环</p>

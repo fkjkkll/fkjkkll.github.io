@@ -215,10 +215,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E6%95%B0%E7%BB%84%E6%8C%87%E9%92%88%E5%92%8C%E6%8C%87%E9%92%88%E6%95%B0%E7%BB%84"><span class="toc-inline-list-text">数组指针和指针数组</span></a></li></ol>
-            </details><h2 id="数组指针和指针数组">数组指针和指针数组</h2>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h2 id="数组指针和指针数组">数组指针和指针数组</h2>
 <p><code>s</code>的类型是二维数组，但是其本身也是一个一维指针（数组指针），其静态类型是<code>char(*)[10]</code>，每次移动是10个char长度也就是10字节。其解引用后静态类型是<code>char*</code>，每次移动是1个char长度也就是1字节。</p>
 <p>值得注意的是，类似函数指针，<code>s、*s、&amp;s</code>其值都是一样的，都是该二维数组首个元素的地址，因此不能将数组名当成是一个值为元素首地址的常规变量！因为永远无法取得其地址。</p>
 <p>因此，下面代码中将<code>s</code>赋值给双重指针<code>ps</code>是完全错误的；双重指针要经过两次间接跳转访问元素：比如<code>ps</code>的值为<code>0x0000ff33</code>，<code>*ps</code>首先跳转到该位置后取其值，比如说那个地址的值为<code>0x0000eedd</code>，将<code>*ps</code>当成字符串输出时，会再次跳转到地址为<code>0x0000eedd</code>的位置取出char，完全乱了。</p>

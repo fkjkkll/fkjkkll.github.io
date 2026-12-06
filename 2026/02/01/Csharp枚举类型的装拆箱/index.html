@@ -216,10 +216,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#1-1-%E5%8E%9F%E7%94%9FHasFlag%E9%97%AE%E9%A2%98"><span class="toc-inline-list-text">1.1 原生HasFlag问题</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#1-2-%E5%86%85%E9%83%A8%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88"><span class="toc-inline-list-text">1.2 内部发生了什么</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#1-3-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9E%9A%E4%B8%BE%E6%98%AFstruct%EF%BC%8C%E4%BD%86%E6%98%AF%E5%8D%B4%E8%83%BD%E7%BB%A7%E6%89%BFclass"><span class="toc-inline-list-text">1.3 为什么枚举是struct，但是却能继承class</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#1-4-%E5%80%BC%E7%B1%BB%E5%9E%8B%E6%B2%A1%E6%9C%89%E6%96%B9%E6%B3%95%E8%A1%A8%E7%9A%84%E8%A7%A3%E9%87%8A"><span class="toc-inline-list-text">1.4 值类型没有方法表的解释</span></a></li></ol>
-            </details><h1>1 优化位枚举（20260201）</h1>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h1>1 优化位枚举（20260201）</h1>
 <h2 id="1-1-原生HasFlag问题">1.1 原生HasFlag问题</h2>
 <ul>
 <li>原生的HasFlag方法会将枚举装箱为Enum类型，产生性能开销</li>

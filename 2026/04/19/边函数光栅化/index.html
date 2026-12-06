@@ -218,10 +218,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E7%AE%97%E6%B3%95%E7%AE%80%E4%BB%8B"><span class="toc-inline-list-text">算法简介</span></a><ol class="toc-inline-list-child"><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E6%95%B0%E5%AD%A6%E6%9C%AC%E8%B4%A8"><span class="toc-inline-list-text">数学本质</span></a></li><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E5%A2%9E%E9%87%8F%E6%B1%82%E5%80%BC"><span class="toc-inline-list-text">增量求值</span></a></li><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E5%AE%B9%E5%BF%8D%E5%BA%A6"><span class="toc-inline-list-text">容忍度</span></a></li></ol></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E5%AE%9E%E7%8E%B0%E4%BB%A3%E7%A0%81"><span class="toc-inline-list-text">实现代码</span></a><ol class="toc-inline-list-child"><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E6%95%88%E7%8E%87%E5%AF%B9%E6%AF%94"><span class="toc-inline-list-text">效率对比</span></a></li><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E9%80%82%E7%94%A8%E6%80%A7%E5%AF%B9%E6%AF%94"><span class="toc-inline-list-text">适用性对比</span></a></li></ol></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E5%B1%80%E9%99%90%E6%80%A7%E4%B8%8E%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9"><span class="toc-inline-list-text">局限性与注意事项</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E6%80%BB%E7%BB%93"><span class="toc-inline-list-text">总结</span></a></li></ol>
-            </details><h1>边函数光栅化 (Edge Function Rasterization)</h1>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h1>边函数光栅化 (Edge Function Rasterization)</h1>
 <h2 id="算法简介">算法简介</h2>
 <p>边函数光栅化，又称 <strong>Pineda’s Algorithm</strong>，由 Juan Pineda 于 1988 年 SIGGRAPH 论文 <em>A Parallel Algorithm for Polygon Rasterization</em> 提出。它是现代 GPU 硬件光栅化的基础算法。</p>
 <p>核心思想：<strong>多边形的每条边将平面划分为两个半平面，点在多边形内部当且仅当它在所有边的内侧半平面内。</strong></p>
@@ -380,8 +381,8 @@
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/%E7%AE%97%E6%B3%95/" rel="tag"># 算法</a>
               <a href="/tags/%E5%9B%BE%E5%BD%A2%E5%AD%A6/" rel="tag"># 图形学</a>
+              <a href="/tags/%E7%AE%97%E6%B3%95/" rel="tag"># 算法</a>
           </div>
 
         

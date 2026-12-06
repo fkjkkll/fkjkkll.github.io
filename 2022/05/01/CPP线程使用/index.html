@@ -215,10 +215,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E5%87%BD%E6%95%B0%E4%BB%8B%E7%BB%8D"><span class="toc-inline-list-text">函数介绍</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E5%A4%9A%E7%BA%BF%E7%A8%8B%E8%BE%93%E5%87%BA%E6%95%B0%E5%AD%97"><span class="toc-inline-list-text">多线程输出数字</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E5%A4%9A%E7%BA%BF%E7%A8%8B%E8%BE%93%E5%87%BAABC"><span class="toc-inline-list-text">多线程输出ABC</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E6%9D%A1%E4%BB%B6%E5%8F%98%E9%87%8F"><span class="toc-inline-list-text">条件变量</span></a></li></ol>
-            </details><h2 id="函数介绍">函数介绍</h2>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h2 id="函数介绍">函数介绍</h2>
 <ul>
 <li><code>lock_guard</code>：锁定互斥锁后，生命周期结束后会自动释放，不需要手动解锁，也无法手动解锁</li>
 <li><code>unique_lock</code>：多数情况与上面一个可以相互替代，但是其更具功能性（付出一些代价）。<code>unique_lock</code>可以进行unlock操作，因此可以和条件变量搭配使用</li>

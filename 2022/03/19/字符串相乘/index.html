@@ -217,10 +217,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#1-1-%E5%B8%B8%E8%A7%84%E6%B3%95"><span class="toc-inline-list-text">1.1 常规法</span></a></li><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#1-2-%E4%BC%98%E5%8C%96%E7%AB%96%E5%BC%8F-LC%E9%AB%98%E8%B5%9E-%E5%BE%88%E9%9A%BE%E6%83%B3%E5%88%B0%E5%95%8A"><span class="toc-inline-list-text">1.2 优化竖式 (LC高赞)(很难想到啊)</span></a></li></ol>
-            </details><h1>43 <a target="_blank" rel="noopener" href="https://leetcode-cn.com/problems/multiply-strings/">字符串相乘</a></h1>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h1>43 <a target="_blank" rel="noopener" href="https://leetcode-cn.com/problems/multiply-strings/">字符串相乘</a></h1>
 <p><em>两数A位和B位，相加后位数最大为<code>max(A, B)+1</code>；相乘后最大位数为<code>A+B</code></em></p>
 <h3 id="1-1-常规法">1.1 常规法</h3>
 <p>将两个串的指针位置<code>m</code>和<code>n</code>、进位<code>c</code>统一放入while循环，代码就会很<strong>优美</strong>。 代码可以继续优化速度存储：addtion函数改为原地相加，但是会破坏代码的逻辑性，就不改了。</p>

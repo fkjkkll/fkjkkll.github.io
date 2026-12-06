@@ -215,10 +215,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E6%A0%B8%E5%BF%83%E7%BB%93%E6%9E%84"><span class="toc-inline-list-text">核心结构</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E5%AE%9E%E7%8E%B0"><span class="toc-inline-list-text">实现</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E6%80%BB%E7%BB%93"><span class="toc-inline-list-text">总结</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E5%AE%9E%E7%8E%B0-2"><span class="toc-inline-list-text">实现</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E6%80%BB%E7%BB%93-2"><span class="toc-inline-list-text">总结</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E5%AE%9E%E7%8E%B0-3"><span class="toc-inline-list-text">实现</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E6%80%BB%E7%BB%93-3"><span class="toc-inline-list-text">总结</span></a></li></ol>
-            </details><h1>稀疏集</h1>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h1>稀疏集</h1>
 <blockquote>
 <p>SparseSet（稀疏集） 是一种专为<strong>有界整数 ID</strong>设计的高性能集合数据结构，核心优势是插入、删除、查询、清空均为 O (1) 时间复杂度，且<strong>遍历高效、缓存友好</strong>。它通过稀疏数组（sparse）+ 密集数组（dense）+ 元素计数（n） 实现，广泛用于游戏引擎（如 ECS）、编译器、图算法等场景。</p>
 </blockquote>

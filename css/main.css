@@ -1266,7 +1266,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #530f37;
+  background: #47d460;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2660,6 +2660,39 @@ header.header {
    Lizq · Dark Editorial skin for NexT 8 (scheme: Muse)
    Loaded last (theme_config.custom_file_path.style), so it wins on ties.
    ========================================================================== */
+/* 深色滚动条：让原生滚动条跟主题一致 */
+html {
+  color-scheme: dark;
+}
+/* 注意：Chrome 121+ 同时支持 scrollbar-width/scrollbar-color，
+   一旦声明这两个标准属性，::-webkit-scrollbar 的尺寸设置会被完全忽略，
+   所以标准写法只留给不支持 ::-webkit-scrollbar 的浏览器（Firefox）。 */
+@supports (-moz-appearance: none) {
+  html {
+    scrollbar-color: #2f343d #131519;
+    scrollbar-width: auto;
+  }
+}
+::-webkit-scrollbar {
+  width: 15px;
+  height: 15px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2f3540;
+  background-clip: padding-box;
+  border: 2px solid transparent;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3c4450;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
 :root {
   --bg: #131519;
   --bg-soft: #171a20;
@@ -2716,16 +2749,37 @@ h6 {
 }
 /* --- header: brand left, nav right --------------------------------------- */
 .header {
+  position: sticky;
+  top: 0;
+  z-index: 120;
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 24px;
   max-width: var(--measure);
   margin: 0 auto;
-  padding: 46px 28px 0;
-  background: none;
-  box-shadow: none;
+  padding: 16px 28px 14px;
+  background: #131519;
   border: 0;
+}
+/* NexT 把 header 和 main-inner 分装在 .column 里，.column 只有 header 高，
+   sticky 的粘附范围被限制在 149px 内，等于不生效；用 contents 让 header
+   直接参与 .main 的布局，粘附范围变成整页。 */
+.column {
+  display: contents;
+}
+header.header {
+  padding: 16px 28px 14px;
+}
+.header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 18px;
+  background: linear-gradient(to bottom, #131519, rgba(19,21,25,0));
+  pointer-events: none;
 }
 .site-brand-container {
   display: block;
@@ -2815,6 +2869,10 @@ h6 {
 }
 /* mobile: nav collapses into a toggle row */
 @media (max-width: 767px) {
+  .toc-inline .toc-inline-list {
+    max-height: 32vh;
+    overflow-y: auto;
+  }
   .header {
     align-items: center;
     padding-top: 26px;
@@ -2868,6 +2926,10 @@ h6 {
   font-size: 0.9375rem;
 }
 @media (max-width: 767px) {
+  .toc-inline .toc-inline-list {
+    max-height: 32vh;
+    overflow-y: auto;
+  }
   .home-hero {
     padding: 64px 28px 44px;
   }
@@ -3141,6 +3203,104 @@ h6 {
 .toc-inline a:hover {
   color: var(--accent);
 }
+/* --- 宽屏：目录固定到左侧栏 --- */
+@media (min-width: 1340px) {
+  .main-inner.post .toc-inline,
+  .main-inner.page .toc-inline {
+    position: fixed;
+    top: 100px;
+    left: calc(50% - 646px);
+    width: 216px;
+    max-height: calc(100vh - 160px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0 0 0 12px;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    font-size: 0.78rem;
+    line-height: 1.7;
+    z-index: 10;
+  }
+  .main-inner.post .toc-inline::before,
+  .main-inner.page .toc-inline::before {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--muted-dim);
+    font-family: var(--sans);
+    font-size: 0.625rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    content: "目录";
+  }
+  .main-inner.post .toc-inline > summary,
+  .main-inner.page .toc-inline > summary {
+    display: none;
+  }
+  .main-inner.post .toc-inline ol,
+  .main-inner.post .toc-inline ul {
+    margin: 0;
+  }
+  .main-inner.post .toc-inline li {
+    padding-left: 0;
+    margin: 2px 0;
+  }
+  .main-inner.post .toc-inline li::before {
+    content: none;
+  }
+  .main-inner.post .toc-inline ol ol,
+  .main-inner.post .toc-inline ul ul {
+    margin: 4px 0 4px 10px;
+    padding-left: 8px;
+    border-left: 1px solid var(--line);
+  }
+  .main-inner.post .toc-inline a {
+    color: var(--muted);
+  }
+  .main-inner.post .toc-inline a:hover {
+    color: var(--fg);
+  }
+  .main-inner.post .toc-inline ol ol a {
+    font-size: 0.74rem;
+  }
+  .main-inner.post .toc-inline::-webkit-scrollbar {
+    width: 0;
+  }
+}
+/* --- 目录与正文的当前位置联动 --- */
+.post-body h1,
+.post-body h2,
+.post-body h3,
+.post-body h4 {
+  scroll-margin-top: 88px;
+}
+.toc-inline a.is-active,
+.main-inner.post .toc-inline a.is-active,
+.main-inner.page .toc-inline a.is-active {
+  color: var(--accent);
+  font-weight: 600;
+}
+.toc-inline li.is-ancestor > a,
+.main-inner.post .toc-inline li.is-ancestor > a {
+  color: var(--fg);
+}
+@media (min-width: 1340px) {
+  .main-inner.post .toc-inline li.is-active > a::before {
+    position: absolute;
+    left: -12px;
+    color: var(--accent);
+    content: "";
+    width: 2px;
+    height: 1.05em;
+    margin-top: 0.32em;
+    background: var(--accent);
+    border-radius: 2px;
+  }
+  .main-inner.post .toc-inline li {
+    position: relative;
+  }
+}
 /* pagination */
 .pagination {
   display: flex;
@@ -3211,7 +3371,7 @@ h6 {
 .post-body h4 {
   margin: 2.2em 0 0.8em;
   line-height: 1.45;
-  scroll-margin-top: 24px;
+  scroll-margin-top: 88px;
 }
 .post-body h1 {
   font-size: 1.625rem;
@@ -3769,8 +3929,15 @@ h6 {
 }
 /* --- small screens ------------------------------------------------------- */
 @media (max-width: 767px) {
+  .toc-inline .toc-inline-list {
+    max-height: 32vh;
+    overflow-y: auto;
+  }
   .header {
-    padding: 26px 20px 0;
+    padding: 14px 20px 12px;
+  }
+  header.header {
+    padding: 14px 20px 12px;
   }
   .search-pop-overlay .search-popup {
     border: 0;

@@ -216,10 +216,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E8%A7%86%E8%A7%92%E7%A7%BB%E5%8A%A8%E5%92%8C%E7%BC%A9%E6%94%BE"><span class="toc-inline-list-text">视角移动和缩放</span></a></li></ol>
-            </details><h3 id="视角移动和缩放">视角移动和缩放</h3>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h3 id="视角移动和缩放">视角移动和缩放</h3>
 <p>假如你的游戏场景是在XZ平面的，而你的相机是俯视角的，你希望玩家可以拖动屏幕来移动视角，双指交互可以缩放视角。针对这个需求，在FGUI里，包含用户输入的组件：SwipeGesture和PinchGesture。拖动相机分成两个阶段：第一阶段，手指按下并拖动，此时要求场景完全跟随手指移动（跟手）；第二阶段，当手指松开后，根据松开前delta阈值，低于阈值则不进行惯性操作，否则需要根据松开前的速度进行惯性制动位移。</p>
 <h4 id="正交相机">正交相机</h4>
 <p>正交相机的orthographicSize代表相机高度的一半对应的世界距离，将它乘以2再除以屏幕高度，就可以得到单位像素对应的世界距离。FGUI屏幕delta可以转化为unity屏幕像素delta，最终对应世界空间的delta。<br>

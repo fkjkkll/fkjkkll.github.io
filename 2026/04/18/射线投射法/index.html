@@ -218,10 +218,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E9%80%9A%E8%BF%87%E4%BA%A4%E7%82%B9"><span class="toc-inline-list-text">通过交点</span></a><ol class="toc-inline-list-child"><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E5%BD%A2%E5%BC%8F1"><span class="toc-inline-list-text">形式1</span></a></li><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E5%BD%A2%E5%BC%8F2"><span class="toc-inline-list-text">形式2</span></a></li><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E5%BD%A2%E5%BC%8F3%EF%BC%88%E5%BD%A2%E5%BC%8F1%E6%97%A0%E9%99%A4%E6%B3%95%E7%89%88%E6%9C%AC%EF%BC%89"><span class="toc-inline-list-text">形式3（形式1无除法版本）</span></a></li><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E5%BD%A2%E5%BC%8F3%EF%BC%88%E5%BD%A2%E5%BC%8F2%E6%97%A0%E9%99%A4%E6%B3%95%E7%89%88%E6%9C%AC%EF%BC%89"><span class="toc-inline-list-text">形式3（形式2无除法版本）</span></a></li></ol></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#Optimized"><span class="toc-inline-list-text">Optimized</span></a><ol class="toc-inline-list-child"><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E5%BD%A2%E5%BC%8F3%EF%BC%88%E6%A0%87%E9%87%8F%E5%B1%95%E5%BC%80%EF%BC%89"><span class="toc-inline-list-text">形式3（标量展开）</span></a></li><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#%E5%BD%A2%E5%BC%8F4"><span class="toc-inline-list-text">形式4</span></a></li></ol></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#%E6%95%88%E7%8E%87%E5%B1%95%E7%A4%BA"><span class="toc-inline-list-text">效率展示</span></a></li></ol>
-            </details><h1>射线检测法</h1>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h1>射线检测法</h1>
 <p>经常用于判断点是否在多边形内部，可用于处理非凸多边形，不要求顺时针逆时针，该算法的思路十分巧妙：</p>
 <p>从目标点向任意约定方向，通常选 <strong>右侧（X 轴正方向）</strong> 发射一条无限长的水平射线，统计这条射线与多边形边的相交次数</p>
 <ul>
@@ -332,8 +333,8 @@
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/%E7%AE%97%E6%B3%95/" rel="tag"># 算法</a>
               <a href="/tags/%E5%9B%BE%E5%BD%A2%E5%AD%A6/" rel="tag"># 图形学</a>
+              <a href="/tags/%E7%AE%97%E6%B3%95/" rel="tag"># 算法</a>
           </div>
 
         

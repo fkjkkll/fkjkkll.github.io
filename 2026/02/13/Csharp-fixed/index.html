@@ -215,10 +215,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#1%E3%80%81%E5%9B%BA%E5%AE%9A%E6%89%98%E7%AE%A1%E5%AF%B9%E8%B1%A1%E7%9A%84%E5%9C%B0%E5%9D%80"><span class="toc-inline-list-text">1、固定托管对象的地址</span></a></li><li class="toc-inline-list-item toc-inline-list-level-2"><a class="toc-inline-list-link" href="#2%E3%80%81%E5%9B%BA%E5%AE%9A%E5%A4%A7%E5%B0%8F%E7%BC%93%E5%86%B2%E5%8C%BA%E5%AD%97%E6%AE%B5fixed-buffer"><span class="toc-inline-list-text">2、固定大小缓冲区字段fixed buffer</span></a><ol class="toc-inline-list-child"><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#2-1-%E5%AE%9E%E9%99%85%E5%BA%94%E7%94%A8"><span class="toc-inline-list-text">2.1 实际应用</span></a></li></ol></li></ol>
-            </details><h2 id="1、固定托管对象的地址">1、固定托管对象的地址</h2>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h2 id="1、固定托管对象的地址">1、固定托管对象的地址</h2>
 <p>.NET的GC在进行可达性遍历后会将所有使用到的内存进行压缩（Compact），空出一整块未使用的内存方便后续申请使用，这时候，原先代码里还在使用的内存就可能会变动位置，指针就会失效。所以fixed在这里的作用就是告诉GC不要compact我这个托管对象，常常配合指针进行较为底层的操作。</p>
 <figure class="highlight c#"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">unsafe</span></span><br><span class="line">&#123;</span><br><span class="line">    <span class="built_in">int</span>[] arr = &#123;<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>&#125;;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">fixed</span> (<span class="built_in">int</span>* p = arr)</span><br><span class="line">    &#123;</span><br><span class="line">        <span class="comment">// scope范围内arr会被pin住，GC不会移动它</span></span><br><span class="line">        Console.WriteLine(p[<span class="number">0</span>]);</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 <ul>

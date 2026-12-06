@@ -218,10 +218,11 @@
     
     
     <div class="post-body" itemprop="articleBody">
-            <details class="toc-inline">
+            <details class="toc-inline" open>
               <summary>目录</summary>
               <ol class="toc-inline-list"><li class="toc-inline-list-item toc-inline-list-level-3"><a class="toc-inline-list-link" href="#NPC%E5%B9%B3%E6%BB%91%E8%BF%90%E5%8A%A8"><span class="toc-inline-list-text">NPC平滑运动</span></a></li></ol>
-            </details><h3 id="NPC平滑运动">NPC平滑运动</h3>
+            </details>
+            <script src="/js/toc-scrollspy.js" defer></script><h3 id="NPC平滑运动">NPC平滑运动</h3>
 <p>NPC被赋予一组路线比如List<Vector3>，NPC按照路线行进。当遇到转角时，如果直接改变朝向，NPC会显得过于程序化，必然是不可取的。该篇博客尝试了两种方法，分别是“转角圆弧”和“惰性转向”</p>
 <h4 id="1-转角圆弧">1 转角圆弧</h4>
 <p>在转角时，根据预留量（可以设定与速度线性相关）提前脱离路径转弯，转弯的圆弧是两组边的内切圆。此时NPC的转弯角速度可以根据运动速度、预留量，转角的角度，精确求得。</p>
